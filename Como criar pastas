@@ -1,0 +1,11 @@
+4. Selecione Create new file.
+5. No campo Name your file..., 
+digite o nome da nova subpasta 
+seguido de uma barra e o nome de um arquivo,
+por exemplo: nova-subpasta/README.md 
+(se você não tiver entrado na pasta principal 
+antes, digite
+(pasta-principal/nova-subpasta/README.md).
+Obs: o arquivo .txt só é criado pois github.com 
+não permite pastas vazias, pode excluir depois 
+de subir um arquivo. 
